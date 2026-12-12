@@ -26,9 +26,14 @@
 
 ## 照片來源
 
-- 首頁照片：五穀文化村，<https://www.wuguu.com.tw/>
-- 關於園區照片：勞鼠探世界，<https://linnote.com/miaoli-feature-pavilion/>
-- 陶藝誌照片：mikago.tw，<https://mikago.tw/post-225431252/>
+- 封面照片使用需求提供的圖片：<https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROTkwgciM500wh4GB3Sff2cpx-fLWI2S6lpKjyqhYk0Dn9aVOQOpRluLpe&s=10>
+- 關於、手作課程、線上選物與陶藝誌沿用原網站的 Unsplash 示意照片。
+
+## 課程價格
+
+- 手捏陶・日常小器：NT$ 490／人
+- 手拉坏・陶輪體驗：NT$ 740／人
+- 柴燒文化・窯場巡禮：NT$ 325／人
 
 ## 專案檔案
 
