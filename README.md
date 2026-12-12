@@ -1,4 +1,4 @@
-# 陶然 TÁORÁN｜公館陶藝
+# 陶然一下｜公館陶藝・體驗・選物
 
 苗栗公館陶藝工坊的繁體中文響應式網站示範，以單一靜態 HTML 建置，無需安裝套件或建置步驟。
 
@@ -24,6 +24,12 @@
 - Publish Directory：`.`
 - Branch：`main`
 
+## 照片來源
+
+- 首頁照片：五穀文化村，<https://www.wuguu.com.tw/>
+- 關於園區照片：勞鼠探世界，<https://linnote.com/miaoli-feature-pavilion/>
+- 陶藝誌照片：mikago.tw，<https://mikago.tw/post-225431252/>
+
 ## 專案檔案
 
 - `index.html`：網站原始碼（HTML、CSS、JavaScript）
@@ -38,4 +44,6 @@ Repository 不應加入暫存目錄、憑證、API 金鑰或其他機密資料�
 ## 文化資料
 
 公館／苗栗陶業文化簡介參考國家文化記憶庫「苗栗陶」：<https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Invisible&id=332930>
+
+
 
