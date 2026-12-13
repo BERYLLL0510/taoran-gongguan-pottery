@@ -27,7 +27,8 @@
 ## 照片來源
 
 - 封面照片使用需求提供的圖片：<https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROTkwgciM500wh4GB3Sff2cpx-fLWI2S6lpKjyqhYk0Dn9aVOQOpRluLpe&s=10>
-- 關於、手作課程、線上選物與陶藝誌沿用原網站的 Unsplash 示意照片。
+- 八項線上選物與三篇公館陶藝誌使用提供的 Google Drive 資料夾照片，依檔名配對：<https://drive.google.com/drive/folders/1cper8qUOL2wIiuV3Lo4-xYTv2iS-MoZG>
+- 關於與手作課程沿用原網站的 Unsplash 示意照片。
 
 ## 課程價格
 
